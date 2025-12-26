@@ -37,7 +37,7 @@ foo@bar:~$ mkdir build && cd build
 By default cmake will install our build into the system directories.
 To define a custom install directory we simply pass it to cmake:
 ```console
-foo@bar:build $ cmake .. -DCMAKE_INSTALL_PREFIX=../_install
+foo@bar:build $ cmake .. -DCMAKE_INSTALL_PREFIX=../install
 ```
 Or just configure with defaults
 ```console
